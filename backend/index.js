@@ -1,7 +1,11 @@
 import http from 'http';
 import PG from 'pg';
 
-const port = Number(process.env.port);
+const user = process.env.DB_USER;
+const pass = process.env.DB_PASSWORD;
+const host = process.env.DB_HOST;
+const db_port = process.env.DB_PORT;
+const port = Number(process.env.BACKEND_PORT)
 
 const client = new PG.Client(
   `postgres://${user}:${pass}@${host}:${db_port}`
